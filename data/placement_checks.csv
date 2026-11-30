@@ -1,0 +1,5 @@
+case,n,u,v,W,H,enumerated_placements,formula_placements
+requested,8,"(2, 3)","(5, 1)",5,3,15,15
+negative-coordinate,8,"(-2, 1)","(1, -2)",3,3,25,25
+span-W-equals-n,8,"(8, 0)","(0, 1)",8,1,0,0
+span-H-equals-n,8,"(1, 0)","(0, 8)",1,8,0,0

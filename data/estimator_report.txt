@@ -1,0 +1,6 @@
+C references checked against independently integrated closed-form table values (tolerance 1e-6).
+(p,q)=(1,1) signed_relative_discrepancy_percent=0.00555604760863
+(p,q)=(0,1) signed_relative_discrepancy_percent=0.00210321099856
+(p,q)=(-1,1) signed_relative_discrepancy_percent=0.00133272567202
+(p,q)=(7,9) signed_relative_discrepancy_percent=0.0115405360894
+(p,q)=(-3,11) signed_relative_discrepancy_percent=0.00667344754275

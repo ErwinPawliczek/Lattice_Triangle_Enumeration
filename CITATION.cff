@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these research materials, please cite this repository."
+title: "Lattice Triangles with a Prescribed Angle: Reproducibility Package"
+authors:
+  - family-names: Pawliczek
+    given-names: Erwin
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ErwinPawliczek/Lattice_Triangle_Enumeration"
